@@ -217,6 +217,9 @@
 
   Object.assign(D, {
     "© 2026 FINDIA PUENTES · Proyecto universitario en desarrollo":"© 2026 FINDIA PUENTES · University project in development",
+    "Nota de transparencia:":"Transparency note:",
+    "antes de utilizar este formulario para gestionar solicitudes reales de participantes, el equipo debe completar la identificación formal de la persona o entidad responsable del tratamiento y aprobar los procedimientos internos correspondientes.":"before using this form to manage real participant requests, the team must complete the formal identification of the data controller and approve the relevant internal procedures.",
+
     "El proyecto es una iniciativa universitaria en desarrollo y su forma jurídica prevista es una asociación sin ánimo de lucro, pendiente de formalización.":"The project is a university initiative in development and its planned legal form is a non-profit association, pending formalisation.",
     "Aviso legal":"Legal notice",
     "Política de Privacidad":"Privacy Policy",
