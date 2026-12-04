@@ -63,3 +63,6 @@
 .form-privacy-summary strong{display:block;color:#2f5445;font-size:12px;margin:0 0 6px}
 .form-privacy-summary p{margin:6px 0;color:#64746a;font-size:11px;line-height:1.65}
 .form-privacy-summary a{color:#245e50;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+
+.footer-bottom{flex-wrap:wrap;align-items:flex-start}
+.footer-bottom span{max-width:100%;overflow-wrap:anywhere;line-height:1.75}
