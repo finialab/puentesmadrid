@@ -2,10 +2,12 @@
 
 Web del proyecto FINDIA PUENTES para descubrir actividades culturales, deportivas y musicales en Madrid capital. Está abierta a personas españolas y extranjeras, sin límite de edad.
 
-El sitio está publicado actualmente en el dominio personalizado `findialab.me`. El nombre público del proyecto y de la web es **FINDIA PUENTES**.
+El sitio está publicado actualmente en el dominio personalizado `findialab.me`. El nombre público del proyecto y de la web es **FINDIA PUENTES**. Su forma jurídica prevista es una asociación sin ánimo de lucro; a fecha de esta revisión sigue descrito públicamente como proyecto universitario en desarrollo y no se afirma que la asociación esté formalmente constituida o inscrita.
 
 ## Estructura
-- `index.html`: portada, buscador, explicación del proyecto, fuentes y privacidad.
+- `index.html`: portada, buscador, explicación del proyecto, fuentes y acceso a la documentación legal.
+- `aviso-legal.html`, `privacidad.html`, `cookies.html`, `condiciones.html` y `participacion.html`: páginas legales y de transparencia.
+- `assets/css/legal.css`: estilos responsive compartidos por las páginas legales.
 - `mi-lista.html`: actividades guardadas y formulario de solicitud con Turnstile.
 - `gracias.html`: confirmación del envío.
 - `404.html`: página de error.
@@ -44,6 +46,10 @@ El correo sale desde la cuenta Google propietaria de la aplicación y utiliza la
 ## Precios y ordenación
 Las opciones se ordenan por prioridad de coste: oportunidades con posibilidades gratuitas primero, después tarifas municipales de bajo coste y finalmente precios que requieren confirmación. Las tarifas deportivas y de música enlazan al documento oficial consultado. Para recursos culturales no existe tarifa única, por lo que se explica que el precio depende del evento. En clubes privados se recomienda comprobar cuota, matrícula, licencia/seguro, equipación y transporte por separado.
 
+
+## Documentación legal
+
+La web dispone de páginas independientes para aviso legal, privacidad, cookies y almacenamiento local, condiciones de uso y participación/acompañamiento. La documentación describe el funcionamiento técnico actual y deja claro que la forma jurídica de asociación es la prevista, no una inscripción acreditada. Antes de iniciar un piloto real debe identificarse formalmente a la persona o entidad responsable del tratamiento, facilitar su domicilio y confirmar contratos/garantías de proveedores y el inventario de cookies del widget externo.
 
 ## Seguridad y protección de datos del formulario
 
