@@ -216,6 +216,37 @@
   };
 
   Object.assign(D, {
+    "Aviso legal":"Legal notice",
+    "Política de Privacidad":"Privacy Policy",
+    "Privacidad":"Privacy",
+    "Política de cookies":"Cookie Policy",
+    "Cookies":"Cookies",
+    "Condiciones de uso":"Terms of use",
+    "Participación":"Participation",
+    "Participación y acompañamiento":"Participation and support",
+    "Proyecto universitario en desarrollo":"University project in development",
+    "Modelo jurídico previsto: asociación sin ánimo de lucro, pendiente de formalización":"Planned legal form: non-profit association, pending formalisation",
+    "Un proyecto social con información clara.":"A social project with clear information.",
+    "FINDIA PUENTES es actualmente una iniciativa universitaria en desarrollo. Su forma jurídica prevista es una asociación sin ánimo de lucro, pendiente de formalización. No somos el Ayuntamiento ni representamos oficialmente a los centros enlazados.":"FINDIA PUENTES is currently a university project in development. Its planned legal form is a non-profit association, pending formalisation. We are not Madrid City Council and do not officially represent the linked centres.",
+    "Actividades de terceros":"Third-party activities",
+    "El catálogo es orientativo y enlaza a las fuentes oficiales disponibles. Los horarios, precios, plazas y requisitos pueden cambiar; comprueba siempre las condiciones con la entidad organizadora.":"The catalogue is for guidance and links to available official sources. Opening times, prices, places and requirements may change; always check conditions with the organising entity.",
+    "Consulta las condiciones de uso ↗":"Read the terms of use ↗",
+    "Datos personales":"Personal data",
+    "La web no tiene cuentas de usuario, no utiliza GPS ni incorpora herramientas propias de analítica. La lista se mantiene temporalmente en tu navegador. El formulario utiliza Google Apps Script para enviar las solicitudes y Cloudflare Turnstile para reducir envíos automatizados.":"The website has no user accounts, does not use GPS and does not include its own analytics tools. Your list is kept temporarily in your browser. The form uses Google Apps Script to send requests and Cloudflare Turnstile to reduce automated submissions.",
+    "Consulta la Política de Privacidad ↗":"Read the Privacy Policy ↗",
+    "Cookies y almacenamiento":"Cookies and storage",
+    "La lista de actividades utiliza almacenamiento de sesión del navegador. La página del formulario incorpora un servicio externo de seguridad. Explicamos estos mecanismos en nuestra política específica.":"The activity list uses browser session storage. The form page includes an external security service. These mechanisms are explained in our dedicated policy.",
+    "Consulta Cookies y almacenamiento local ↗":"Read about cookies and local storage ↗",
+    "Conoce los principios de participación ↗":"Read our participation principles ↗",
+    "Antes de enviar tu solicitud":"Before submitting your request",
+    "FINDIA PUENTES es un proyecto universitario en desarrollo cuyo modelo jurídico previsto es una asociación sin ánimo de lucro, todavía pendiente de formalización. Utilizaremos los datos que facilites únicamente para gestionar y responder a esta solicitud. No incluyas documentación, datos bancarios, información sanitaria ni detalles sensibles.":"FINDIA PUENTES is a university project in development whose planned legal form is a non-profit association, pending formalisation. We will use the details you provide only to manage and respond to this request. Do not include identity documents, bank details, health information or sensitive details.",
+    "He leído y acepto la ":"I have read and accept the ",
+    " y las ":" and the ",
+    "; además, consiento que mis datos se utilicen para gestionar y responder a esta solicitud.":"; I also consent to my data being processed to manage and respond to this request.",
+    "Consultar la Política de Privacidad":"Read the Privacy Policy",
+    "He leído y acepto la Política de Privacidad y las Condiciones de uso, y consiento el tratamiento de mis datos para gestionar y responder a esta solicitud":"I have read and accept the Privacy Policy and Terms of Use, and consent to my data being processed to manage and respond to this request"
+  });
+  Object.assign(D, {
     "y la":"and the",
     "Idioma":"Language",
     "Conoce cómo te acompañamos":"Learn how we support you",
