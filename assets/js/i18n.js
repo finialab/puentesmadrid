@@ -216,6 +216,8 @@
   };
 
   Object.assign(D, {
+    "© 2026 FINDIA PUENTES · Proyecto universitario en desarrollo":"© 2026 FINDIA PUENTES · University project in development",
+    "El proyecto es una iniciativa universitaria en desarrollo y su forma jurídica prevista es una asociación sin ánimo de lucro, pendiente de formalización.":"The project is a university initiative in development and its planned legal form is a non-profit association, pending formalisation.",
     "Aviso legal":"Legal notice",
     "Política de Privacidad":"Privacy Policy",
     "Privacidad":"Privacy",
